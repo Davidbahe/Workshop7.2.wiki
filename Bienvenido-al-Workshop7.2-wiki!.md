@@ -24,7 +24,7 @@ https://www.tinkercad.com/things/3xCnj5Rb8wU-workshop-7-juan-caicedo-david-barra
 # Maestro 
 El maestro se encarga de realizar el encendido del sistema y pedir los valores de la temperatura, con esto se puede realizar la acción de prender la señal del LED en caso de que esta sea mayor a 30°. 
 
-![image](https://user-images.githubusercontent.com/62405298/169194958-aeb6be80-4ef8-446e-8209-fae4464eeb89.png)
+![image](https://user-images.githubusercontent.com/62405298/169195562-330cee98-66bd-46f1-a8e7-4f41a2bcadc7.png)
 
 
 A continuación se encuentra el código implementado en el maestro. 
