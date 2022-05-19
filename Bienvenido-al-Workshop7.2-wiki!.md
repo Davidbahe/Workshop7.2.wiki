@@ -1,4 +1,3 @@
-### Bienvenido al Workshop7.2 wiki!
 ## David Barragán, Juan Diego Caicedo 
 #Comunicación I2C
 El protocolo de comunicación I2C con Arduino es ampliamente utilizado en multitud de sensores y actuadores. Esto se debe principalmente a dos factores. 
